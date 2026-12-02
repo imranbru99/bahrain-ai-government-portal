@@ -1,0 +1,1160 @@
+{
+  "name": "Bahrain",
+  "slug": "bahrain",
+  "iso2": "BH",
+  "accent": "#CE1126",
+  "capital": "Manama",
+  "officialName": "Kingdom of Bahrain",
+  "tagline": "Manama files of the Al Khalifa cabinet, from the CPR smart card to the oil and environment ministry",
+  "population": "~1.5 million (2025 estimate)",
+  "departmentsOnline": 21,
+  "languages": [
+    "Arabic"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "The CPR smart card is the identity residents carry",
+    "Oil and environment are one minister, and sustainable development is another",
+    "Four governorates, not a generic set of provinces"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-education",
+    "ministry-of-finance-and-national-economy",
+    "ministry-of-the-interior",
+    "ministry-of-foreign-affairs",
+    "ministry-of-justice-islamic-affairs-and-waqf"
+  ],
+  "nationalFocus": "Manama cabinet services: the CPR smart card, oil and environment, and the four governorates.",
+  "geo": {
+    "levels": [
+      "Governorate",
+      "Area",
+      "Block"
+    ],
+    "regions": [
+      {
+        "name": "Capital",
+        "districts": [
+          {
+            "name": "Manama",
+            "areas": [
+              "Manama",
+              "Juffair"
+            ]
+          },
+          {
+            "name": "Juffair",
+            "areas": [
+              "Juffair",
+              "Manama"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Muharraq",
+        "districts": [
+          {
+            "name": "Muharraq",
+            "areas": [
+              "Muharraq",
+              "Hidd"
+            ]
+          },
+          {
+            "name": "Hidd",
+            "areas": [
+              "Hidd",
+              "Muharraq"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern",
+        "districts": [
+          {
+            "name": "Hamad Town",
+            "areas": [
+              "Hamad Town",
+              "A'ali"
+            ]
+          },
+          {
+            "name": "A'ali",
+            "areas": [
+              "A'ali",
+              "Hamad Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Southern",
+        "districts": [
+          {
+            "name": "Riffa",
+            "areas": [
+              "Riffa",
+              "Awali"
+            ]
+          },
+          {
+            "name": "Awali",
+            "areas": [
+              "Awali",
+              "Riffa"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Constitutional monarchy. The king is head of state and appoints the prime minister and the cabinet; the National Assembly has an elected chamber and an appointed shura council.",
+  "executive": "Verified 2 December 2026: King Hamad bin Isa Al Khalifa; Crown Prince and Prime Minister Salman bin Hamad Al Khalifa. The cabinet list includes oil and environment as one minister and a minister of sustainable development.",
+  "repoDescription": "Bahrain portal for the Al Khalifa cabinet in Manama: the CPR smart card, the oil and environment ministry, and the four governorates. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "The Ministry of Health runs Salmaniya Medical Complex and the public clinics. The CPR smart card is what the file is opened against.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Health card on the CPR",
+          "description": "Health card on the CPR is filed with Ministry of Health. The Ministry of Health runs Salmaniya Medical Complex and the public clinics. The CPR smart card is what the file is opened against."
+        },
+        {
+          "name": "Salmaniya referral",
+          "description": "Salmaniya referral is filed with Ministry of Health. The Ministry of Health runs Salmaniya Medical Complex and the public clinics. The CPR smart card is what the file is opened against."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is filed with Ministry of Health. The Ministry of Health runs Salmaniya Medical Complex and the public clinics. The CPR smart card is what the file is opened against."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Health card on the CPR file, so Ministry of Health sends the applicant back.",
+        "Salmaniya referral slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination certificate was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Health will not open a Health card on the CPR file from a phone photo alone.",
+        "Keep the stamped receipt for Salmaniya referral with the CPR smart card until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Health card on the CPR",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Health card on the CPR",
+              "body": "The Ministry of Health runs Salmaniya Medical Complex and the public clinics. The CPR smart card is what the file is opened against. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Health card on the CPR form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Health card on the CPR receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education",
+      "name": "Ministry of Education",
+      "description": "The Ministry of Education runs government schools. Higher education is not a separate cabinet row on the current list.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Government school enrolment",
+          "description": "Government school enrolment is filed with Ministry of Education. The Ministry of Education runs government schools. Higher education is not a separate cabinet row on the current list."
+        },
+        {
+          "name": "Exam certificate",
+          "description": "Exam certificate is filed with Ministry of Education. The Ministry of Education runs government schools. Higher education is not a separate cabinet row on the current list."
+        },
+        {
+          "name": "Teacher file",
+          "description": "Teacher file is filed with Ministry of Education. The Ministry of Education runs government schools. Higher education is not a separate cabinet row on the current list."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Government school enrolment file, so Ministry of Education sends the applicant back.",
+        "Exam certificate slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher file was issued without the stamp Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Education will not open a Government school enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Exam certificate with the CPR smart card until Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Government school enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Government school enrolment",
+              "body": "The Ministry of Education runs government schools. Higher education is not a separate cabinet row on the current list. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Government school enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Government school enrolment receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance-and-national-economy",
+      "name": "Ministry of Finance and National Economy",
+      "description": "Finance and the national economy collect tax and customs. The CPR number is the identifier on the file.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Tax certificate",
+          "description": "Tax certificate is filed with Ministry of Finance and National Economy. Finance and the national economy collect tax and customs. The CPR number is the identifier on the file."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance and National Economy. Finance and the national economy collect tax and customs. The CPR number is the identifier on the file."
+        },
+        {
+          "name": "Budget payment receipt",
+          "description": "Budget payment receipt is filed with Ministry of Finance and National Economy. Finance and the national economy collect tax and customs. The CPR number is the identifier on the file."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Tax certificate file, so Ministry of Finance and National Economy sends the applicant back.",
+        "Customs declaration slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Budget payment receipt was issued without the stamp Ministry of Finance and National Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Finance and National Economy will not open a Tax certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Customs declaration with the CPR smart card until Ministry of Finance and National Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Tax certificate",
+              "body": "Finance and the national economy collect tax and customs. The CPR number is the identifier on the file. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Tax certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Tax certificate receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-interior",
+      "name": "Ministry of the Interior",
+      "description": "Interior issues the CPR smart card and runs the police. It is separate from justice.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "CPR smart card",
+          "description": "CPR smart card is filed with Ministry of the Interior. Interior issues the CPR smart card and runs the police. It is separate from justice."
+        },
+        {
+          "name": "Passport",
+          "description": "Passport is filed with Ministry of the Interior. Interior issues the CPR smart card and runs the police. It is separate from justice."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Police clearance is filed with Ministry of the Interior. Interior issues the CPR smart card and runs the police. It is separate from justice."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the CPR smart card file, so Ministry of the Interior sends the applicant back.",
+        "Passport slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Police clearance was issued without the stamp Ministry of the Interior requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of the Interior will not open a CPR smart card file from a phone photo alone.",
+        "Keep the stamped receipt for Passport with the CPR smart card until Ministry of the Interior marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CPR smart card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CPR smart card",
+              "body": "Interior issues the CPR smart card and runs the police. It is separate from justice. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the CPR smart card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CPR smart card receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Foreign affairs handles consular papers and documents for use abroad. Residents open the file in Manama and must show the CPR smart card.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs. Foreign affairs handles consular papers and documents for use abroad. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Ministry of Foreign Affairs. Foreign affairs handles consular papers and documents for use abroad. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Visa note",
+          "description": "Visa note is filed with Ministry of Foreign Affairs. Foreign affairs handles consular papers and documents for use abroad. Residents open the file in Manama and must show the CPR smart card."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Consular registration file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Document legalisation slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Visa note was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Foreign Affairs will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Document legalisation with the CPR smart card until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Foreign affairs handles consular papers and documents for use abroad. Residents open the file in Manama and must show the CPR smart card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice-islamic-affairs-and-waqf",
+      "name": "Ministry of Justice, Islamic Affairs and Waqf",
+      "description": "Justice is combined with Islamic affairs and waqf on the cabinet list. Courts, notaries, and endowments are this row.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Criminal record",
+          "description": "Criminal record is filed with Ministry of Justice, Islamic Affairs and Waqf. Justice is combined with Islamic affairs and waqf on the cabinet list. Courts, notaries, and endowments are this row."
+        },
+        {
+          "name": "Waqf extract",
+          "description": "Waqf extract is filed with Ministry of Justice, Islamic Affairs and Waqf. Justice is combined with Islamic affairs and waqf on the cabinet list. Courts, notaries, and endowments are this row."
+        },
+        {
+          "name": "Notary copy",
+          "description": "Notary copy is filed with Ministry of Justice, Islamic Affairs and Waqf. Justice is combined with Islamic affairs and waqf on the cabinet list. Courts, notaries, and endowments are this row."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Criminal record file, so Ministry of Justice, Islamic Affairs and Waqf sends the applicant back.",
+        "Waqf extract slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Notary copy was issued without the stamp Ministry of Justice, Islamic Affairs and Waqf requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Justice, Islamic Affairs and Waqf will not open a Criminal record file from a phone photo alone.",
+        "Keep the stamped receipt for Waqf extract with the CPR smart card until Ministry of Justice, Islamic Affairs and Waqf marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record",
+              "body": "Justice is combined with Islamic affairs and waqf on the cabinet list. Courts, notaries, and endowments are this row. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Criminal record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-oil-and-environment",
+      "name": "Ministry of Oil and Environment",
+      "description": "Oil and environment are one minister, covering petroleum and environmental permits on a small island.",
+      "icon": "Mountain",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is filed with Ministry of Oil and Environment. Oil and environment are one minister, covering petroleum and environmental permits on a small island."
+        },
+        {
+          "name": "Petroleum site pass",
+          "description": "Petroleum site pass is filed with Ministry of Oil and Environment. Oil and environment are one minister, covering petroleum and environmental permits on a small island."
+        },
+        {
+          "name": "Emissions query",
+          "description": "Emissions query is filed with Ministry of Oil and Environment. Oil and environment are one minister, covering petroleum and environmental permits on a small island."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Environmental permit file, so Ministry of Oil and Environment sends the applicant back.",
+        "Petroleum site pass slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Emissions query was issued without the stamp Ministry of Oil and Environment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Oil and Environment will not open a Environmental permit file from a phone photo alone.",
+        "Keep the stamped receipt for Petroleum site pass with the CPR smart card until Ministry of Oil and Environment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental permit",
+              "body": "Oil and environment are one minister, covering petroleum and environmental permits on a small island. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Environmental permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental permit receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-electricity-and-water-affairs",
+      "name": "Ministry of Electricity and Water Affairs",
+      "description": "Electricity and water are one minister. Household EWA accounts are this desk. Residents open the file in Manama and must show the CPR smart card.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Electricity account",
+          "description": "Electricity account is filed with Ministry of Electricity and Water Affairs. Electricity and water are one minister. Household EWA accounts are this desk. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Water connection",
+          "description": "Water connection is filed with Ministry of Electricity and Water Affairs. Electricity and water are one minister. Household EWA accounts are this desk. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Bill dispute",
+          "description": "Bill dispute is filed with Ministry of Electricity and Water Affairs. Electricity and water are one minister. Household EWA accounts are this desk. Residents open the file in Manama and must show the CPR smart card."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Electricity account file, so Ministry of Electricity and Water Affairs sends the applicant back.",
+        "Water connection slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Bill dispute was issued without the stamp Ministry of Electricity and Water Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Electricity and Water Affairs will not open a Electricity account file from a phone photo alone.",
+        "Keep the stamped receipt for Water connection with the CPR smart card until Ministry of Electricity and Water Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity account",
+              "body": "Electricity and water are one minister. Household EWA accounts are this desk. Residents open the file in Manama and must show the CPR smart card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Electricity account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity account receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-housing-and-urban-planning",
+      "name": "Ministry of Housing and Urban Planning",
+      "description": "Housing and urban planning run public housing applications and planning permits.",
+      "icon": "Home",
+      "accent": "#9F1239",
+      "services": [
+        {
+          "name": "Housing application",
+          "description": "Housing application is filed with Ministry of Housing and Urban Planning. Housing and urban planning run public housing applications and planning permits."
+        },
+        {
+          "name": "Planning permit",
+          "description": "Planning permit is filed with Ministry of Housing and Urban Planning. Housing and urban planning run public housing applications and planning permits."
+        },
+        {
+          "name": "Urban plan extract",
+          "description": "Urban plan extract is filed with Ministry of Housing and Urban Planning. Housing and urban planning run public housing applications and planning permits."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Housing application file, so Ministry of Housing and Urban Planning sends the applicant back.",
+        "Planning permit slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Urban plan extract was issued without the stamp Ministry of Housing and Urban Planning requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Housing and Urban Planning will not open a Housing application file from a phone photo alone.",
+        "Keep the stamped receipt for Planning permit with the CPR smart card until Ministry of Housing and Urban Planning marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Housing application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Housing application",
+              "body": "Housing and urban planning run public housing applications and planning permits. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Housing application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Housing application receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-works",
+      "name": "Ministry of Works",
+      "description": "Works covers government construction and roads, separate from housing. Residents open the file in Manama and must show the CPR smart card.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Road report",
+          "description": "Road report is filed with Ministry of Works. Works covers government construction and roads, separate from housing. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Building completion certificate",
+          "description": "Building completion certificate is filed with Ministry of Works. Works covers government construction and roads, separate from housing. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Works tender file",
+          "description": "Works tender file is filed with Ministry of Works. Works covers government construction and roads, separate from housing. Residents open the file in Manama and must show the CPR smart card."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Road report file, so Ministry of Works sends the applicant back.",
+        "Building completion certificate slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Works tender file was issued without the stamp Ministry of Works requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Works will not open a Road report file from a phone photo alone.",
+        "Keep the stamped receipt for Building completion certificate with the CPR smart card until Ministry of Works marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Road report",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Road report",
+              "body": "Works covers government construction and roads, separate from housing. Residents open the file in Manama and must show the CPR smart card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Road report form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Road report receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-municipalities-affairs-and-agriculture",
+      "name": "Ministry of Municipalities Affairs and Agriculture",
+      "description": "Municipalities and agriculture are one minister, covering municipal services and the remaining farms.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Municipal licence",
+          "description": "Municipal licence is filed with Ministry of Municipalities Affairs and Agriculture. Municipalities and agriculture are one minister, covering municipal services and the remaining farms."
+        },
+        {
+          "name": "Farm registration",
+          "description": "Farm registration is filed with Ministry of Municipalities Affairs and Agriculture. Municipalities and agriculture are one minister, covering municipal services and the remaining farms."
+        },
+        {
+          "name": "Market permit",
+          "description": "Market permit is filed with Ministry of Municipalities Affairs and Agriculture. Municipalities and agriculture are one minister, covering municipal services and the remaining farms."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Municipal licence file, so Ministry of Municipalities Affairs and Agriculture sends the applicant back.",
+        "Farm registration slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Market permit was issued without the stamp Ministry of Municipalities Affairs and Agriculture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Municipalities Affairs and Agriculture will not open a Municipal licence file from a phone photo alone.",
+        "Keep the stamped receipt for Farm registration with the CPR smart card until Ministry of Municipalities Affairs and Agriculture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Municipal licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Municipal licence",
+              "body": "Municipalities and agriculture are one minister, covering municipal services and the remaining farms. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Municipal licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Municipal licence receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industry-and-commerce",
+      "name": "Ministry of Industry and Commerce",
+      "description": "Industry and commerce license companies and industrial premises. Residents open the file in Manama and must show the CPR smart card.",
+      "icon": "Factory",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Commercial registration",
+          "description": "Commercial registration is filed with Ministry of Industry and Commerce. Industry and commerce license companies and industrial premises. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Industrial licence",
+          "description": "Industrial licence is filed with Ministry of Industry and Commerce. Industry and commerce license companies and industrial premises. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Company extract",
+          "description": "Company extract is filed with Ministry of Industry and Commerce. Industry and commerce license companies and industrial premises. Residents open the file in Manama and must show the CPR smart card."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Commercial registration file, so Ministry of Industry and Commerce sends the applicant back.",
+        "Industrial licence slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Company extract was issued without the stamp Ministry of Industry and Commerce requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Industry and Commerce will not open a Commercial registration file from a phone photo alone.",
+        "Keep the stamped receipt for Industrial licence with the CPR smart card until Ministry of Industry and Commerce marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Commercial registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Commercial registration",
+              "body": "Industry and commerce license companies and industrial premises. Residents open the file in Manama and must show the CPR smart card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Commercial registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Commercial registration receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-and-legal-affairs",
+      "name": "Ministry of Labour and Legal Affairs",
+      "description": "The cabinet row combines labour and legal affairs. Work permits and labour complaints are opened here.",
+      "icon": "Users",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Work permit",
+          "description": "Work permit is filed with Ministry of Labour and Legal Affairs. The cabinet row combines labour and legal affairs. Work permits and labour complaints are opened here."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Ministry of Labour and Legal Affairs. The cabinet row combines labour and legal affairs. Work permits and labour complaints are opened here."
+        },
+        {
+          "name": "Legal affairs referral",
+          "description": "Legal affairs referral is filed with Ministry of Labour and Legal Affairs. The cabinet row combines labour and legal affairs. Work permits and labour complaints are opened here."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Work permit file, so Ministry of Labour and Legal Affairs sends the applicant back.",
+        "Labour complaint slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Legal affairs referral was issued without the stamp Ministry of Labour and Legal Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Labour and Legal Affairs will not open a Work permit file from a phone photo alone.",
+        "Keep the stamped receipt for Labour complaint with the CPR smart card until Ministry of Labour and Legal Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Work permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Work permit",
+              "body": "The cabinet row combines labour and legal affairs. Work permits and labour complaints are opened here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Work permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Work permit receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-social-development",
+      "name": "Ministry of Social Development",
+      "description": "Social development runs family and disability assistance. Residents open the file in Manama and must show the CPR smart card.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Social assistance file",
+          "description": "Social assistance file is filed with Ministry of Social Development. Social development runs family and disability assistance. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Disability assessment",
+          "description": "Disability assessment is filed with Ministry of Social Development. Social development runs family and disability assistance. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Family counselling referral",
+          "description": "Family counselling referral is filed with Ministry of Social Development. Social development runs family and disability assistance. Residents open the file in Manama and must show the CPR smart card."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Social assistance file file, so Ministry of Social Development sends the applicant back.",
+        "Disability assessment slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Family counselling referral was issued without the stamp Ministry of Social Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Social Development will not open a Social assistance file file from a phone photo alone.",
+        "Keep the stamped receipt for Disability assessment with the CPR smart card until Ministry of Social Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social assistance file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Social assistance file",
+              "body": "Social development runs family and disability assistance. Residents open the file in Manama and must show the CPR smart card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Social assistance file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Social assistance file receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transportation-and-telecommunications",
+      "name": "Ministry of Transportation and Telecommunications",
+      "description": "Transportation and telecommunications are one minister, covering transport permits and telecom licences.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Vehicle registration card",
+          "description": "Vehicle registration card is filed with Ministry of Transportation and Telecommunications. Transportation and telecommunications are one minister, covering transport permits and telecom licences."
+        },
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Ministry of Transportation and Telecommunications. Transportation and telecommunications are one minister, covering transport permits and telecom licences."
+        },
+        {
+          "name": "Telecom licence",
+          "description": "Telecom licence is filed with Ministry of Transportation and Telecommunications. Transportation and telecommunications are one minister, covering transport permits and telecom licences."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Vehicle registration card file, so Ministry of Transportation and Telecommunications sends the applicant back.",
+        "Driving licence slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Telecom licence was issued without the stamp Ministry of Transportation and Telecommunications requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Transportation and Telecommunications will not open a Vehicle registration card file from a phone photo alone.",
+        "Keep the stamped receipt for Driving licence with the CPR smart card until Ministry of Transportation and Telecommunications marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Vehicle registration card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Vehicle registration card",
+              "body": "Transportation and telecommunications are one minister, covering transport permits and telecom licences. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Vehicle registration card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Vehicle registration card receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-tourism",
+      "name": "Ministry of Tourism",
+      "description": "Tourism is its own minister, licensing hotels and tourism businesses. Residents open the file in Manama and must show the CPR smart card.",
+      "icon": "Plane",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Hotel licence",
+          "description": "Hotel licence is filed with Ministry of Tourism. Tourism is its own minister, licensing hotels and tourism businesses. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Tourism permit",
+          "description": "Tourism permit is filed with Ministry of Tourism. Tourism is its own minister, licensing hotels and tourism businesses. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Event clearance",
+          "description": "Event clearance is filed with Ministry of Tourism. Tourism is its own minister, licensing hotels and tourism businesses. Residents open the file in Manama and must show the CPR smart card."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Hotel licence file, so Ministry of Tourism sends the applicant back.",
+        "Tourism permit slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Event clearance was issued without the stamp Ministry of Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Tourism will not open a Hotel licence file from a phone photo alone.",
+        "Keep the stamped receipt for Tourism permit with the CPR smart card until Ministry of Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hotel licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Hotel licence",
+              "body": "Tourism is its own minister, licensing hotels and tourism businesses. Residents open the file in Manama and must show the CPR smart card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Hotel licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Hotel licence receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-information",
+      "name": "Ministry of Information",
+      "description": "Information licenses media outlets. Residents open the file in Manama and must show the CPR smart card.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Media licence",
+          "description": "Media licence is filed with Ministry of Information. Information licenses media outlets. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Publication clearance",
+          "description": "Publication clearance is filed with Ministry of Information. Information licenses media outlets. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Broadcast complaint",
+          "description": "Broadcast complaint is filed with Ministry of Information. Information licenses media outlets. Residents open the file in Manama and must show the CPR smart card."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Media licence file, so Ministry of Information sends the applicant back.",
+        "Publication clearance slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Broadcast complaint was issued without the stamp Ministry of Information requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Information will not open a Media licence file from a phone photo alone.",
+        "Keep the stamped receipt for Publication clearance with the CPR smart card until Ministry of Information marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Media licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Media licence",
+              "body": "Information licenses media outlets. Residents open the file in Manama and must show the CPR smart card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Media licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Media licence receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-sustainable-development",
+      "name": "Ministry of Sustainable Development",
+      "description": "Sustainable development is a named minister in the current cabinet, separate from oil and environment.",
+      "icon": "Leaf",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Sustainability report filing",
+          "description": "Sustainability report filing is filed with Ministry of Sustainable Development. Sustainable development is a named minister in the current cabinet, separate from oil and environment."
+        },
+        {
+          "name": "Development project query",
+          "description": "Development project query is filed with Ministry of Sustainable Development. Sustainable development is a named minister in the current cabinet, separate from oil and environment."
+        },
+        {
+          "name": "Indicator request",
+          "description": "Indicator request is filed with Ministry of Sustainable Development. Sustainable development is a named minister in the current cabinet, separate from oil and environment."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Sustainability report filing file, so Ministry of Sustainable Development sends the applicant back.",
+        "Development project query slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Indicator request was issued without the stamp Ministry of Sustainable Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Sustainable Development will not open a Sustainability report filing file from a phone photo alone.",
+        "Keep the stamped receipt for Development project query with the CPR smart card until Ministry of Sustainable Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sustainability report filing",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Sustainability report filing",
+              "body": "Sustainable development is a named minister in the current cabinet, separate from oil and environment. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Sustainability report filing form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Sustainability report filing receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-youth-affairs",
+      "name": "Ministry of Youth Affairs",
+      "description": "Youth affairs is its own minister, not a unit inside education. Residents open the file in Manama and must show the CPR smart card.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is filed with Ministry of Youth Affairs. Youth affairs is its own minister, not a unit inside education. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Club recognition",
+          "description": "Club recognition is filed with Ministry of Youth Affairs. Youth affairs is its own minister, not a unit inside education. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Youth event permit",
+          "description": "Youth event permit is filed with Ministry of Youth Affairs. Youth affairs is its own minister, not a unit inside education. Residents open the file in Manama and must show the CPR smart card."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Youth programme file, so Ministry of Youth Affairs sends the applicant back.",
+        "Club recognition slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Youth event permit was issued without the stamp Ministry of Youth Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Youth Affairs will not open a Youth programme file from a phone photo alone.",
+        "Keep the stamped receipt for Club recognition with the CPR smart card until Ministry of Youth Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Youth programme",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Youth programme",
+              "body": "Youth affairs is its own minister, not a unit inside education. Residents open the file in Manama and must show the CPR smart card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Youth programme form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Youth programme receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-cabinet-affairs",
+      "name": "Ministry of Cabinet Affairs",
+      "description": "Cabinet affairs coordinates the council of ministers and the prime minister's instructions to line ministries.",
+      "icon": "Landmark",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "Cabinet decision extract",
+          "description": "Cabinet decision extract is filed with Ministry of Cabinet Affairs. Cabinet affairs coordinates the council of ministers and the prime minister's instructions to line ministries."
+        },
+        {
+          "name": "Committee referral",
+          "description": "Committee referral is filed with Ministry of Cabinet Affairs. Cabinet affairs coordinates the council of ministers and the prime minister's instructions to line ministries."
+        },
+        {
+          "name": "Follow-up note",
+          "description": "Follow-up note is filed with Ministry of Cabinet Affairs. Cabinet affairs coordinates the council of ministers and the prime minister's instructions to line ministries."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Cabinet decision extract file, so Ministry of Cabinet Affairs sends the applicant back.",
+        "Committee referral slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Follow-up note was issued without the stamp Ministry of Cabinet Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Cabinet Affairs will not open a Cabinet decision extract file from a phone photo alone.",
+        "Keep the stamped receipt for Committee referral with the CPR smart card until Ministry of Cabinet Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cabinet decision extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cabinet decision extract",
+              "body": "Cabinet affairs coordinates the council of ministers and the prime minister's instructions to line ministries. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Cabinet decision extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cabinet decision extract receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defence-affairs",
+      "name": "Ministry of Defence Affairs",
+      "description": "Defence affairs handles service papers for the Bahrain Defence Force. Residents open the file in Manama and must show the CPR smart card.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Service certificate",
+          "description": "Service certificate is filed with Ministry of Defence Affairs. Defence affairs handles service papers for the Bahrain Defence Force. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of Defence Affairs. Defence affairs handles service papers for the Bahrain Defence Force. Residents open the file in Manama and must show the CPR smart card."
+        },
+        {
+          "name": "Base pass query",
+          "description": "Base pass query is filed with Ministry of Defence Affairs. Defence affairs handles service papers for the Bahrain Defence Force. Residents open the file in Manama and must show the CPR smart card."
+        }
+      ],
+      "commonIssues": [
+        "The CPR smart card spelling does not match the Service certificate file, so Ministry of Defence Affairs sends the applicant back.",
+        "Defence clearance slots in Manama fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Base pass query was issued without the stamp Ministry of Defence Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPR smart card. Ministry of Defence Affairs will not open a Service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the CPR smart card until Ministry of Defence Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Service certificate",
+              "body": "Defence affairs handles service papers for the Bahrain Defence Force. Residents open the file in Manama and must show the CPR smart card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPR smart card to the form",
+              "body": "The name and number on the CPR smart card must match the Service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Service certificate receipt before you leave Manama. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
